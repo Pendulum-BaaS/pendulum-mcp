@@ -1,0 +1,51 @@
+{
+  "name": "@pendulum-baas/mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "pendulum-mcp": "dist/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pendulum-BaaS/mcp.git"
+  },
+  "homepage": "https://github.com/Pendulum-BaaS/mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Pendulum-BaaS/mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "baas",
+    "backend-as-a-service",
+    "pendulum",
+    "natural-language",
+    "cli"
+  ],
+  "author": "Pendulum BaaS",
+  "license": "MIT",
+  "description": "MCP Server for natural language querying locally",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "commander": "^8.3.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
